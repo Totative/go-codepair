@@ -8,8 +8,8 @@ or event names of its own.
 
 ## Gate
 
-`gate` is the command. Each override in `.gate.toml` is there because a runner
-cannot resolve that check from PATH.
+`gate` is the command. Each override in `.gate.toml` except `test` (the per-package coverage floor) is there
+because a runner cannot resolve that check from PATH.
 
 ## Shape
 
