@@ -1,3 +1,5 @@
+inert = ["**/*.md", "LICENSE"]
+
 # Detection's `go test -race ./...` credits a package only for lines its own
 # tests execute and has no per-package floor. This run is that suite plus
 # -coverpkg=./... and the 75% floor.
