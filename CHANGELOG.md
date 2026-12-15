@@ -6,6 +6,8 @@ Notable changes to `go-codepair`. The format follows
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-15
+
 ### Added
 
 - `ErrLocked` and `ErrBurned`: `Host.Accept` returns them when the limiter refuses the remote.
