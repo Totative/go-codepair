@@ -1,5 +1,2 @@
 reconciled = "canon v0.1.0-poc"
 
-[deviations]
-patterns-release-00001 = "the org reusable workflow publishes and signs; a uses: job cannot check out"
-patterns-release-00003 = "the reusable workflow attests and publishes, so the caller must grant both scopes"
