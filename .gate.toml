@@ -28,7 +28,7 @@ needs = ["tools"]
 # Builds the pinned actionlint once, then lints the workflows; the module pins it like the
 # other tools, so a runner downloads nothing from GitHub releases.
 [gates.workflows]
-run = '[ -n "$CI" ] || ./scripts/actionlint'
+run = 'gate actions-allowed "$(go tool -n actionlint)"'
 
 # Compiles the module and its tests for Windows, where a build-tagged file can
 # break without any Linux check noticing.
