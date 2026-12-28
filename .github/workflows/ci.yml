@@ -7,6 +7,7 @@ on:
   pull_request:
   workflow_dispatch:
   push:
+    paths-ignore: ["**.md"]
     branches: [main]
   # Off the hour so it is not in the same burst as every other weekly cron.
   # Unchanged deps still get a govulncheck pass when a CVE is published later.
@@ -53,7 +54,7 @@ jobs:
       # Pinned rather than floating: a gate release that changes detection must not change this
       # repository's verdict without a commit here.
       - name: Install gate
-        run: go install github.com/Rethunk-Tech/rethunk-gate-cli/cmd/gate@v0.13.0
+        uses: Rethunk-Tech/gh-actions/setup-gate@dcd8d1d8718ba599e0bf9a24d5745bc20e891c7d # v1.40
 
       # gate runs `canon verify` when canon is on PATH, as it does locally.
       - name: Set up canon
