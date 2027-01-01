@@ -1,4 +1,4 @@
-FROM gcr.io/oss-fuzz-base/base-builder-go:v1@sha256:b8d4d29e013b4ca958062f8c7e3d9ae42112a3188e80b32edf6ee71384cef5b4
+FROM gcr.io/oss-fuzz-base/base-builder-go:v1@sha256:160198a379a19e970abe36aeb40e3311ef81377c134398a8cc93aef17d72c91b
 COPY . $SRC/go-codepair
 WORKDIR $SRC/go-codepair
 COPY .clusterfuzzlite/build.sh $SRC/build.sh
